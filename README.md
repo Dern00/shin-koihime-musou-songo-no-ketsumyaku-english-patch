@@ -13,7 +13,7 @@ An unofficial English translation of *Bloodline of Son Go* (真・恋姫†夢�
 ## Features
 
 - English dialogue and narration throughout the 16-chapter campaign, camp episodes, *Otome Story*, and *The False Prophet*. Characters use their Japanese names.
-- English lettering in illustrated scenes and their Gallery stills, including the two-part reveal in the doctor’s ending.
+- English lettering in illustrated scenes and their Gallery stills.
 - Localized battle briefings, formations, deployment menus, tutorials, combat dialogue, and victory and defeat artwork.
 - English launcher, title art, menus, settings, map labels, Gallery, and illustrated manual.
 - Story text wraps for Gradient, Classic, and Panel dialogue boxes. Longer voiced passages use smaller lettering where needed to keep the spoken line together. The backlog and combat dialogue have their own wrapping.
