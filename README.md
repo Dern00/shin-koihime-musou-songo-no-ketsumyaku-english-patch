@@ -10,6 +10,8 @@ An unofficial English translation of *Bloodline of Son Go* (真・恋姫†夢�
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/issues)
 
+[First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch)
+
 ## Features
 
 - English dialogue and narration throughout the 16-chapter campaign, camp episodes, *Otome Story*, and *The False Prophet*. Characters use their Japanese names.
@@ -49,5 +51,3 @@ For a bug report, include the patch version, chapter or menu, and how to reprodu
 ## Credits
 
 Original game, story, artwork, music, and branding by **BaseSon** and their respective creators. M PLUS 1p is distributed under the SIL Open Font License, included in `fonts/OFL.txt`.
-
-[First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch)
