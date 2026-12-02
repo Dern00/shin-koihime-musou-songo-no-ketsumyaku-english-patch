@@ -4,13 +4,17 @@
 
 An unofficial English translation of *Bloodline of Son Go* (真・恋姫†夢想-革命- 孫呉の血脈), the second game in BaseSon’s *Shin Koihime † Musou -Kakumei-* trilogy for Windows.
 
-**v1.0.12 · English patch for the main campaign, character episodes, battles, and Extras**
+**v1.1 · English patch for the main campaign, character episodes, battles, and Extras**
 
-[![Download v1.0.12](download.svg)](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/releases/download/v1.0.12/Shin_Koihime_Musou_Songo_no_Ketsumyaku_English_Patch_v1.0.12.zip)
+[![Download v1.1](download.svg)](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/releases/download/v1.1/Shin_Koihime_Musou_Songo_no_Ketsumyaku_English_Patch_v1.1.zip)
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/issues)
 
 [First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch)
+
+## What’s new in v1.1
+
+This release aligns names, places, titles, and battle terminology across the trilogy. Deployment screens and battlefield tooltips now fit the revised skill names and their morale costs. The illustrated manual uses the updated terms. Players upgrading from v1.0.12 can extract the full ZIP over their existing installation and continue from their saves.
 
 ## Features
 
@@ -28,7 +32,7 @@ An installed copy of the original Japanese Windows base game that already launch
 ## Installation
 
 1. Close the game and launcher. Back up your game folder and saves.
-2. Download the **v1.0.12 patch ZIP** using the button above.
+2. Download the **v1.1 patch ZIP** using the button above.
 3. Extract its contents into the folder containing `songo.exe` and `bootmenu.exe`. Keep the `config`, `fonts`, and `html` folders in place and accept file replacements.
 4. Open `bootmenu.exe` and choose **Launch Game**. Choose **Manual** to open the English guide. For a separate installation, run its own `songo.exe` directly.
 

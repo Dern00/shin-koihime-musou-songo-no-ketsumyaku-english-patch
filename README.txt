@@ -1,5 +1,5 @@
 Shin Koihime Musou: Revolution - Bloodline of Son Go
-English patch 1.0.12 for the Japanese Windows installation of 孫呉の血脈
+English patch 1.1 for the Japanese Windows installation of 孫呉の血脈
 
 Installation
 

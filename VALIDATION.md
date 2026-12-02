@@ -1,4 +1,12 @@
-# Bloodline of Son Go v1.0.12 validation
+# Bloodline of Son Go validation
+
+## v1.1 release checks
+
+- The full ZIP was extracted over a clean Japanese installation and launched to the English title screen. All 127 files matched the release manifest after extraction and on an installation upgraded from v1.0.12.
+- With Bold enabled, the revised story passages fit their dialogue boxes and backlog entries. A save created on v1.0.12 loaded in v1.1, and Auto advanced through the updated voiced dialogue.
+- The longest revised skill heading, Prestige of the Ryuu Banner, displayed with its morale cost on deployment, officer review, and the battlefield. Its description fit in four lines. Triggering Red Cliffs Inferno displayed the Burn effect and its damage interval in the active status tooltip.
+
+## v1.0.12 release checks
 
 | Area | Checks completed |
 | --- | --- |
