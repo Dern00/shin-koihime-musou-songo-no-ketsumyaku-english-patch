@@ -10,7 +10,7 @@ An unofficial English translation of *Bloodline of Son Go* (真・恋姫†夢�
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/issues)
 
-[First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch)
+[First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch) | [Third game in the trilogy · Ryuuki no Taibou English Patch](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch)
 
 ## What’s new in v1.1
 
