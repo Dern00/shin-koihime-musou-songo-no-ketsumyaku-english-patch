@@ -6,6 +6,8 @@ An unofficial English translation of *Bloodline of Son Go* (真・恋姫†夢�
 
 **v1.1 · English patch for the main campaign, character episodes, battles, and Extras**
 
+The patch covers the base game only. All append and add-on content remains in Japanese and is excluded from the patch.
+
 [![Download v1.1](download.svg)](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/releases/download/v1.1/Shin_Koihime_Musou_Songo_no_Ketsumyaku_English_Patch_v1.1.zip)
 
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/issues)
