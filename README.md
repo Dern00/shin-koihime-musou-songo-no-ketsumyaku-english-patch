@@ -21,6 +21,15 @@ If you use BaseSon’s official Ver. 2.0 update, **keep `update01.int`, `update0
 3. Copy the small `update99.int` from the hotfix ZIP into the game folder. Keep both English archives alongside the official files.
 4. To update the English manual, back up `html/manual/html/playguide.html` and copy the hotfix’s `html` folder into the game folder. Launch the game normally.
 
+**Your folder should look like this**
+
+Look for these two English patch archives in the folder containing `songo.exe`.
+
+```text
+update98.int    Full English patch (renamed)    716,227,354 bytes
+update99.int    Ver. 2.0 compatibility hotfix   59,509 bytes
+```
+
 [Installation](#installation) · [Existing saves](#existing-saves) · [Removing the patch](#removing-the-patch) · [Report an issue](https://github.com/Dern00/shin-koihime-musou-songo-no-ketsumyaku-english-patch/issues)
 
 [First game in the trilogy · Souten no Haou English Patch](https://github.com/Dern00/shin-koihime-musou-souten-no-haou-english-patch) | [Third game in the trilogy · Ryuuki no Taibou English Patch](https://github.com/Dern00/shin-koihime-musou-ryuuki-no-taibou-english-patch)
